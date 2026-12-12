@@ -1,0 +1,512 @@
+{
+  "meta": {
+    "title": "ও বেহুলা",
+    "subtitle": "ভালোবাসা কখনো মৃত্যুর কাছে হার মানে না।",
+    "audioSrc": "/audio/sunnoh-behula.mp3",
+    "audioDuration": 266.344,
+    "totalStoryDuration": 272.0
+  },
+  "scenes": [
+    {
+      "id": "scene-01",
+      "number": 1,
+      "nameEn": "The Dark Beginning",
+      "nameBn": "অন্ধকার সূচনা",
+      "startTime": 0.0,
+      "endTime": 38.6,
+      "mood": "palace-night",
+      "description": "Moonlit Champaknagar palace, bridal chamber warmth, the serpent Kalnagini strikes Lakhindar."
+    },
+    {
+      "id": "scene-02",
+      "number": 2,
+      "nameEn": "A Love Beyond Time",
+      "nameBn": "কালজয়ী ভালোবাসা",
+      "startTime": 38.6,
+      "endTime": 52.8,
+      "mood": "vow-riverbank",
+      "description": "Behula cradles Lakhindar's hand in tears, vows never to abandon him, palace fades to the misty riverbank."
+    },
+    {
+      "id": "scene-03",
+      "number": 3,
+      "nameEn": "The Raft Journey Begins",
+      "nameBn": "ভেলার যাত্রা শুরু",
+      "startTime": 52.8,
+      "endTime": 106.8,
+      "mood": "moonlit-river",
+      "description": "Behula places Lakhindar on the wooden raft and sets sail as distant villagers watch; wide aerial river sweep."
+    },
+    {
+      "id": "scene-04",
+      "number": 4,
+      "nameEn": "Alone Against the World",
+      "nameBn": "নিসঙ্গ ভেলায় একা",
+      "startTime": 106.8,
+      "endTime": 122.4,
+      "mood": "dawn-mist",
+      "description": "Lonely river past distant villages and birds; Behula touches Lakhindar's face and shields him from harsh glare."
+    },
+    {
+      "id": "scene-05",
+      "number": 5,
+      "nameEn": "The Sacred Shelter",
+      "nameBn": "বটের ছায়ায় আশ্রয়",
+      "startTime": 122.4,
+      "endTime": 137.2,
+      "mood": "banyan-shelter",
+      "description": "Ancient banyan trees line the riverbanks; dappled golden light through leaves as Behula clasps his hand."
+    },
+    {
+      "id": "scene-06",
+      "number": 6,
+      "nameEn": "The Great Storm",
+      "nameBn": "মহাপ্রলয়ের ঝড়",
+      "startTime": 137.2,
+      "endTime": 205.2,
+      "mood": "great-storm",
+      "description": "Black monsoon clouds engulf the sky; lightning, heavy rain, and violent waves batter the raft as Behula shields Lakhindar.",
+      "lightningCues": [162.5, 168.4, 176.2, 180.5, 188.0, 192.0, 195.8, 202.0]
+    },
+    {
+      "id": "scene-07",
+      "number": 7,
+      "nameEn": "The Endless Journey",
+      "nameBn": "অনন্ত যাত্রা ও সূর্যোদয়",
+      "startTime": 205.2,
+      "endTime": 228.5,
+      "mood": "golden-sunrise",
+      "description": "Storm subsides into golden mist and sunrise; majestic wide shot of Behula looking toward the horizon."
+    },
+    {
+      "id": "scene-08",
+      "number": 8,
+      "nameEn": "The Mythological Resolution",
+      "nameBn": "স্বর্গীয় পুনরুজ্জীবন",
+      "startTime": 228.5,
+      "endTime": 243.0,
+      "mood": "celestial-realm",
+      "description": "Ethereal Bengali celestial cloud-palace; Behula prays for Lakhindar's life; divine golden light awakens him."
+    },
+    {
+      "id": "scene-09",
+      "number": 9,
+      "nameEn": "The Final Cinematic Shot",
+      "nameBn": "ও বেহুলা",
+      "startTime": 243.0,
+      "endTime": 272.0,
+      "mood": "starry-finale",
+      "description": "Reunited on the vast golden river drifting into a star-filled night sky, revealing the eternal title."
+    }
+  ],
+  "lyrics": [
+    {
+      "id": "l-01",
+      "sceneId": "scene-01",
+      "stanza": 1,
+      "startTime": 23.3,
+      "endTime": 26.9,
+      "text": "ভাগ্য আমায় ছোবল মারে",
+      "event": "snake-strike"
+    },
+    {
+      "id": "l-02",
+      "sceneId": "scene-01",
+      "stanza": 1,
+      "startTime": 26.9,
+      "endTime": 31.1,
+      "text": "রক্তে বিষের জ্বালা",
+      "event": "lakhindar-collapse"
+    },
+    {
+      "id": "l-03",
+      "sceneId": "scene-01",
+      "stanza": 1,
+      "startTime": 31.1,
+      "endTime": 34.4,
+      "text": "তুমি আমার আঁধার রাতে",
+      "event": "behula-shock"
+    },
+    {
+      "id": "l-04",
+      "sceneId": "scene-01",
+      "stanza": 1,
+      "startTime": 34.4,
+      "endTime": 38.6,
+      "text": "১০০ তারার মালা"
+    },
+
+    {
+      "id": "l-05",
+      "sceneId": "scene-02",
+      "stanza": 2,
+      "startTime": 38.7,
+      "endTime": 42.3,
+      "text": "তোমার আমার এই কাহিনি"
+    },
+    {
+      "id": "l-06",
+      "sceneId": "scene-02",
+      "stanza": 2,
+      "startTime": 42.3,
+      "endTime": 46.1,
+      "text": "হাজার বছর ধরে"
+    },
+    {
+      "id": "l-07",
+      "sceneId": "scene-02",
+      "stanza": 2,
+      "startTime": 46.1,
+      "endTime": 49.5,
+      "text": "ভালোবাসার গান শোনাবে"
+    },
+    {
+      "id": "l-08",
+      "sceneId": "scene-02",
+      "stanza": 2,
+      "startTime": 49.5,
+      "endTime": 52.8,
+      "text": "প্রাচীন কোনো সুরে",
+      "event": "prepare-raft"
+    },
+
+    {
+      "id": "l-09",
+      "sceneId": "scene-03",
+      "stanza": 3,
+      "startTime": 52.8,
+      "endTime": 55.3,
+      "text": "ও বেহুলা",
+      "emphasis": true
+    },
+    {
+      "id": "l-10",
+      "sceneId": "scene-03",
+      "stanza": 3,
+      "startTime": 55.3,
+      "endTime": 58.0,
+      "text": "আমি মরলে"
+    },
+    {
+      "id": "l-11",
+      "sceneId": "scene-03",
+      "stanza": 3,
+      "startTime": 58.0,
+      "endTime": 64.2,
+      "text": "আমায় নিয়ে ভাসাইও ভেলা"
+    },
+    {
+      "id": "l-12",
+      "sceneId": "scene-03",
+      "stanza": 4,
+      "startTime": 64.2,
+      "endTime": 66.8,
+      "text": "ও বেহুলা",
+      "emphasis": true
+    },
+    {
+      "id": "l-13",
+      "sceneId": "scene-03",
+      "stanza": 4,
+      "startTime": 66.8,
+      "endTime": 69.5,
+      "text": "আমি মরলে"
+    },
+    {
+      "id": "l-14",
+      "sceneId": "scene-03",
+      "stanza": 4,
+      "startTime": 69.5,
+      "endTime": 76.0,
+      "text": "আমায় নিয়ে ভাসাইও ভেলা"
+    },
+
+    {
+      "id": "l-15",
+      "sceneId": "scene-04",
+      "stanza": 5,
+      "startTime": 106.8,
+      "endTime": 110.5,
+      "text": "ছাইড়া গেল স্বজন সুজন"
+    },
+    {
+      "id": "l-16",
+      "sceneId": "scene-04",
+      "stanza": 5,
+      "startTime": 110.5,
+      "endTime": 114.3,
+      "text": "তুমি তবু পাশে"
+    },
+    {
+      "id": "l-17",
+      "sceneId": "scene-04",
+      "stanza": 5,
+      "startTime": 114.3,
+      "endTime": 118.2,
+      "text": "তোমার মতন এমন করে"
+    },
+    {
+      "id": "l-18",
+      "sceneId": "scene-04",
+      "stanza": 5,
+      "startTime": 118.2,
+      "endTime": 122.4,
+      "text": "আর কে ভালোবাসে?"
+    },
+
+    {
+      "id": "l-19",
+      "sceneId": "scene-05",
+      "stanza": 6,
+      "startTime": 122.4,
+      "endTime": 126.2,
+      "text": "তোমার কায়া বড়ো মায়া"
+    },
+    {
+      "id": "l-20",
+      "sceneId": "scene-05",
+      "stanza": 6,
+      "startTime": 126.2,
+      "endTime": 130.1,
+      "text": "বটের ছায়া চোখে"
+    },
+    {
+      "id": "l-21",
+      "sceneId": "scene-05",
+      "stanza": 6,
+      "startTime": 130.1,
+      "endTime": 133.6,
+      "text": "আগলে রাখো বন্ধু আমায়"
+    },
+    {
+      "id": "l-22",
+      "sceneId": "scene-05",
+      "stanza": 6,
+      "startTime": 133.6,
+      "endTime": 137.2,
+      "text": "এই দুনিয়া থেকে"
+    },
+
+    {
+      "id": "l-23",
+      "sceneId": "scene-06",
+      "stanza": 7,
+      "startTime": 137.2,
+      "endTime": 139.8,
+      "text": "ও বেহুলা",
+      "emphasis": true
+    },
+    {
+      "id": "l-24",
+      "sceneId": "scene-06",
+      "stanza": 7,
+      "startTime": 139.8,
+      "endTime": 142.4,
+      "text": "আমি মরলে"
+    },
+    {
+      "id": "l-25",
+      "sceneId": "scene-06",
+      "stanza": 7,
+      "startTime": 142.4,
+      "endTime": 148.2,
+      "text": "আমায় নিয়ে ভাসাইও ভেলা"
+    },
+    {
+      "id": "l-26",
+      "sceneId": "scene-06",
+      "stanza": 8,
+      "startTime": 148.2,
+      "endTime": 150.8,
+      "text": "ও বেহুলা",
+      "emphasis": true
+    },
+    {
+      "id": "l-27",
+      "sceneId": "scene-06",
+      "stanza": 8,
+      "startTime": 150.8,
+      "endTime": 153.5,
+      "text": "আমি মরলে"
+    },
+    {
+      "id": "l-28",
+      "sceneId": "scene-06",
+      "stanza": 8,
+      "startTime": 153.5,
+      "endTime": 160.0,
+      "text": "আমায় নিয়ে ভাসাইও ভেলা"
+    },
+
+    {
+      "id": "l-29",
+      "sceneId": "scene-06",
+      "stanza": 9,
+      "startTime": 175.4,
+      "endTime": 179.0,
+      "text": "কালো মেঘে ডুবল আকাশ",
+      "event": "storm-lightning"
+    },
+    {
+      "id": "l-30",
+      "sceneId": "scene-06",
+      "stanza": 9,
+      "startTime": 179.0,
+      "endTime": 182.7,
+      "text": "বজ্র হানাহানি",
+      "event": "storm-lightning"
+    },
+    {
+      "id": "l-31",
+      "sceneId": "scene-06",
+      "stanza": 9,
+      "startTime": 182.7,
+      "endTime": 186.4,
+      "text": "আকাশ জানে তোমায় ভালো"
+    },
+    {
+      "id": "l-32",
+      "sceneId": "scene-06",
+      "stanza": 9,
+      "startTime": 186.4,
+      "endTime": 190.4,
+      "text": "বাসি কতখানি"
+    },
+    {
+      "id": "l-33",
+      "sceneId": "scene-06",
+      "stanza": 10,
+      "startTime": 190.4,
+      "endTime": 194.0,
+      "text": "কালো মেঘে ডুবল আকাশ",
+      "event": "storm-lightning"
+    },
+    {
+      "id": "l-34",
+      "sceneId": "scene-06",
+      "stanza": 10,
+      "startTime": 194.0,
+      "endTime": 197.7,
+      "text": "বজ্র হানাহানি",
+      "event": "storm-lightning"
+    },
+    {
+      "id": "l-35",
+      "sceneId": "scene-06",
+      "stanza": 10,
+      "startTime": 197.7,
+      "endTime": 201.4,
+      "text": "আকাশ জানে তোমায় ভালো"
+    },
+    {
+      "id": "l-36",
+      "sceneId": "scene-06",
+      "stanza": 10,
+      "startTime": 201.4,
+      "endTime": 205.2,
+      "text": "বাসি কতখানি"
+    },
+
+    {
+      "id": "l-37",
+      "sceneId": "scene-07",
+      "stanza": 11,
+      "startTime": 205.2,
+      "endTime": 207.8,
+      "text": "ও বেহুলা",
+      "emphasis": true
+    },
+    {
+      "id": "l-38",
+      "sceneId": "scene-07",
+      "stanza": 11,
+      "startTime": 207.8,
+      "endTime": 210.4,
+      "text": "আমি মরলে"
+    },
+    {
+      "id": "l-39",
+      "sceneId": "scene-07",
+      "stanza": 11,
+      "startTime": 210.4,
+      "endTime": 216.2,
+      "text": "আমায় নিয়ে ভাসাইও ভেলা"
+    },
+    {
+      "id": "l-40",
+      "sceneId": "scene-07",
+      "stanza": 12,
+      "startTime": 216.2,
+      "endTime": 218.8,
+      "text": "ও বেহুলা",
+      "emphasis": true
+    },
+    {
+      "id": "l-41",
+      "sceneId": "scene-07",
+      "stanza": 12,
+      "startTime": 218.8,
+      "endTime": 221.5,
+      "text": "আমি মরলে"
+    },
+    {
+      "id": "l-42",
+      "sceneId": "scene-07",
+      "stanza": 12,
+      "startTime": 221.5,
+      "endTime": 228.5,
+      "text": "আমায় নিয়ে ভাসাইও ভেলা"
+    },
+
+    {
+      "id": "l-43",
+      "sceneId": "scene-09",
+      "stanza": 13,
+      "startTime": 243.0,
+      "endTime": 245.7,
+      "text": "ও বেহুলা",
+      "emphasis": true
+    },
+    {
+      "id": "l-44",
+      "sceneId": "scene-09",
+      "stanza": 13,
+      "startTime": 245.7,
+      "endTime": 248.4,
+      "text": "আমি মরলে"
+    },
+    {
+      "id": "l-45",
+      "sceneId": "scene-09",
+      "stanza": 13,
+      "startTime": 248.4,
+      "endTime": 254.2,
+      "text": "আমায় নিয়ে ভাসাইও ভেলা"
+    },
+    {
+      "id": "l-46",
+      "sceneId": "scene-09",
+      "stanza": 14,
+      "startTime": 254.2,
+      "endTime": 256.9,
+      "text": "ও বেহুলা",
+      "emphasis": true
+    },
+    {
+      "id": "l-47",
+      "sceneId": "scene-09",
+      "stanza": 14,
+      "startTime": 256.9,
+      "endTime": 259.6,
+      "text": "আমি মরলে"
+    },
+    {
+      "id": "l-48",
+      "sceneId": "scene-09",
+      "stanza": 14,
+      "startTime": 259.6,
+      "endTime": 266.0,
+      "text": "আমায় নিয়ে ভাসাইও ভেলা"
+    }
+  ]
+}
